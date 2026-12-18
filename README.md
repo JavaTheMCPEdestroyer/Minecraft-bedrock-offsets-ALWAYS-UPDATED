@@ -1,2 +1,2 @@
-# Minecraft-bedrock-26.70-offsets
-currently i havent released the full offset list im still working on that so please stand by
+I made this for people who want to create cool things for miencraft bedrock it has everything you need
+currently i havent released the full offset list on the main page so check the releases
