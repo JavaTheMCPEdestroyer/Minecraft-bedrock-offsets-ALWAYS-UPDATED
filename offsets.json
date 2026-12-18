@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "game": {
+    "pid": 9148,
+    "module": "Minecraft.Windows.exe",
+    "path": "CANT USE THIS PART",
+    "file_version": "1.26.71.1",
+    "base": "0x7ff78fca0000",
+    "size_of_image": "0x149ee000",
+    "pe_timestamp": 1797019585,
+    "text": {
+      "rva": "0x1000",
+      "vsize": "0x100f1496",
+      "va_start": "0x7ff78fca1000",
+      "va_end": "0x7ff79fd92496"
+    }
+  },
+  "cache_key": {
+    "pid": 9148,
+    "base": "0x7ff78fca0000",
+    "file_version": "1.26.71.1",
+    "size_of_image": "0x149ee000",
+    "pe_timestamp": 1797019585
+  },
+  "signatures": {
+    "InGamePlayScreen::render": {
+      "pattern": "55 41 57 41 56 41 54 56 57 53 48 81 EC C0 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 38 FE FF FF FF 4C 89 C3 48 89 D6 48 89 CF 8B 05 ?? ?? ?? ?? 8B 0D ?? ?? ?? ?? 65 48 8B 14 25 58 00 00 00 48 8B 0C CA",
+      "kind": "func",
+      "note": "also carries the TLS registry slot prologue",
+      "scan_seconds": 0.66,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff790b28e40",
+          "rva": "0xe88e40"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff790b28e40",
+      "rva": "0xe88e40"
+    },
+    "UIScene::render": {
+      "pattern": "55 56 57 53 48 81 EC D8 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 50 01 00 00 FE FF FF FF 48 89 D7 48 89 CB 8B 05 ?? ?? ?? ?? 8B 0D ?? ?? ?? ?? 65 48 8B 14 25 58 00 00 00 48 8B 0C CA 3B 81 04 00 00 00",
+      "kind": "func",
+      "note": "fallback TLS registry slot prologue",
+      "scan_seconds": 0.73,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff796108a80",
+          "rva": "0x6468a80"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff796108a80",
+      "rva": "0x6468a80"
+    },
+    "ItemRegistry::find": {
+      "pattern": "41 57 41 56 56 57 53 48 83 EC 20 48 89 D6 48 89 CF 48 8B 81 A8 00 00 00 48 8B 89 C0 00 00 00 49 23 08 48 C1 E1 04 4C 8B 74 08 08 4C 3B B7 98 00 00 00 ?? ?? 4C 89 C3 4C 8B 3C 08 0F 1F 44 00 00",
+      "kind": "func",
+      "note": "decodes the ItemRegistry item-map offsets",
+      "scan_seconds": 0.76,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff792e5f060",
+          "rva": "0x31bf060"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff792e5f060",
+      "rva": "0x31bf060"
+    },
+    "ItemRegistryRef::wrapper": {
+      "pattern": "56 57 53 48 83 EC 20 48 89 D6 48 8B 51 08 48 85 D2 ?? ?? 8B 42 08 31 FF 0F 1F 84 00 00 00 00 00 85 C0 ?? ?? 44 8D 48 01 F0 44 0F B1 4A 08 ?? ?? 48 8B 01 48 8B 79 08 48 85 C0 ?? ?? 48 89 C1 48 89 F2",
+      "kind": "func",
+      "note": "non-unique allowed",
+      "scan_seconds": 0.76,
+      "hits_total": 2,
+      "hits_in_module": 2,
+      "hits": [
+        {
+          "va": "0x7ff792e7ca10",
+          "rva": "0x31dca10"
+        },
+        {
+          "va": "0x7ff792e7e8a0",
+          "rva": "0x31de8a0"
+        }
+      ],
+      "status": "ok_non_unique",
+      "va": "0x7ff792e7ca10",
+      "rva": "0x31dca10"
+    },
+    "Item::getItem": {
+      "pattern": "55 56 57 53 48 81 EC 08 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 80 00 00 00 FE FF FF FF 44 89 C6 48 89 D7 44 89 4D 74 48 8D 05 ?? ?? ?? ?? 48 89 01 0F 57 C0 0F 11 41 08 0F 11 41 13 66 C7 41 23 01 01",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.93,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff792f0fa60",
+          "rva": "0x326fa60"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff792f0fa60",
+      "rva": "0x326fa60"
+    },
+    "MinecraftUIRenderContext::ctor": {
+      "pattern": "55 41 57 41 56 41 54 56 57 53 48 81 EC 80 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 F8 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 48 8D 05 ?? ?? ?? ?? 48 89 01 48 89 51 08 4C 89 41 10",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.9,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff795eb8080",
+          "rva": "0x6218080"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff795eb8080",
+      "rva": "0x6218080"
+    },
+    "ChatScreen::sendChat_call": {
+      "pattern": "E8 ?? ?? ?? ?? 3C 01 75 ?? 48 8B 8E 58 0D 00 00 48 C7 45 28 00 00 00 00 48 8B 01 48 8B 40 20 48 8D 55 F0 FF 15 ?? ?? ?? ?? 90 48 8B 4D 28",
+      "kind": "callsite",
+      "note": "E8 call site; target decoded live",
+      "scan_seconds": 0.94,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff7913262b3",
+          "rva": "0x16862b3"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff7913262b3",
+      "rva": "0x16862b3"
+    },
+    "MinecraftUIRenderContext::flushText": {
+      "pattern": "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 98 02 00 00 48 8D AC 24 80 00 00 00 44 0F 29 BD 00 02 00 00 44 0F 29 B5 F0 01 00 00 44 0F 29 AD E0 01 00 00 44 0F 29 A5 D0 01 00 00 44 0F 29 9D C0 01 00 00 44 0F 29 95 B0 01 00 00 44 0F 29 8D A0 01 00 00 44 0F 29 85 90 01 00 00 0F 29 BD 80 01 00 00 0F 29 B5 70 01 00 00 48 C7 85 68 01 00 00 FE FF FF FF 4C 89 C3",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.85,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff795eb9120",
+          "rva": "0x6219120"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff795eb9120",
+      "rva": "0x6219120"
+    },
+    "Input::KeyStateRef": {
+      "pattern": "48 8D 15 ?? ?? ?? ?? 83 3C 8A 01",
+      "kind": "instruction",
+      "note": "lea rdx,[rip+disp32] at match+3",
+      "scan_seconds": 1.43,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff7905951e2",
+          "rva": "0x8f51e2"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff7905951e2",
+      "rva": "0x8f51e2"
+    },
+    "Input::CursorRef": {
+      "pattern": "89 05 ?? ?? ?? ?? 80 7B 78 01",
+      "kind": "instruction",
+      "note": "mov [rip+disp32],eax at match+2",
+      "scan_seconds": 0.91,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff790595584",
+          "rva": "0x8f5584"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff790595584",
+      "rva": "0x8f5584"
+    },
+    "Input::LeftButtonRef": {
+      "pattern": "41 FE CE 0F 85 ?? ?? ?? ?? 88 1D ?? ?? ?? ??",
+      "kind": "instruction",
+      "note": "mov [rip+disp32],bl at match+11",
+      "scan_seconds": 0.85,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff790595061",
+          "rva": "0x8f5061"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff790595061",
+      "rva": "0x8f5061"
+    },
+    "GameMode::attack": {
+      "pattern": "55 41 57 41 56 41 54 56 57 53 48 81 EC F0 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 68 01 00 00 FE FF FF FF 4C 89 CB 45 89 C6 49 89 D7 48 89 CF 48 8B 41 08 48 8B 88 00 02 00 00 48 85 C9 ?? ??",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.81,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff79373a7b0",
+          "rva": "0x3a9a7b0"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff79373a7b0",
+      "rva": "0x3a9a7b0"
+    },
+    "GameMode::slot14": {
+      "pattern": "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 78 06 00 00 48 8D AC 24 80 00 00 00 48 C7 85 F0 05 00 00 FE FF FF FF 44 89 CB 4D 89 C6 49 89 D7 48 89 CE C6 85 EF 05 00 00 00 48 8B 0D ?? ?? ?? ??",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.84,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff793739aa0",
+          "rva": "0x3a99aa0"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff793739aa0",
+      "rva": "0x3a99aa0"
+    },
+    "Player::swing": {
+      "pattern": "56 57 55 53 48 81 EC 88 00 00 00 44 89 C7 89 D3 48 89 CE 80 B9 75 04 00 00 01 ?? ?? 8B AE 48 04 00 00 0F B6 96 74 04 00 00 48 89 F1 E8 ?? ?? ?? ?? 89 C1 C1 E9 1F 01 C1 D1 F9 39 CD ?? ?? 83 BE",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.85,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff7932733f0",
+          "rva": "0x35d33f0"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff7932733f0",
+      "rva": "0x35d33f0"
+    },
+    "moveHotbarSelection": {
+      "pattern": "41 56 56 57 53 48 83 EC 38 89 D7 48 89 CE 48 8B 01 48 8B 40 68 FF 15 ?? ?? ?? ?? 48 85 C0 0F 84 3B 01 00 00",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.81,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff791da4990",
+          "rva": "0x2104990"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff791da4990",
+      "rva": "0x2104990"
+    },
+    "setSelectedSlot": {
+      "pattern": "55 41 57 41 56 41 54 56 57 53 48 81 EC 80 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 F8 01 00 00 FE FF FF FF 45 84 C0 75 5E 83 FA 08 77 59 8B 59 10 89 51 10 C6 81 B0 00 00 00 00 B0 01 39 D3 74",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.78,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff79321fab0",
+          "rva": "0x357fab0"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff79321fab0",
+      "rva": "0x357fab0"
+    },
+    "drawItemWrapper": {
+      "pattern": "55 41 57 41 56 41 54 56 57 53 48 81 EC 60 01 00 00 48 8D AC 24 80 00 00 00 44 0F 29 85 D0 00 00 00 0F 29 BD C0 00 00 00 0F 29 B5 B0 00 00 00 48 C7 85 A8 00 00 00 FE FF FF FF",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 0.82,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff79e302270",
+          "rva": "0xe662270"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff79e302270",
+      "rva": "0xe662270"
+    },
+    "itemStackCtorItem": {
+      "pattern": "55 56 48 83 EC 58 48 8D 6C 24 50 48 C7 45 00 FE FF FF FF 49 89 CA 48 8B 45 40 48 8D 0D ?? ?? ?? ?? 49 89 0A 49 8D 4A 08 48 89 4D E0 0F 57 C0 41 0F 11 42 08 41 0F 11 42 13",
+      "kind": "func",
+      "note": "",
+      "scan_seconds": 1.01,
+      "hits_total": 1,
+      "hits_in_module": 1,
+      "hits": [
+        {
+          "va": "0x7ff792f0f940",
+          "rva": "0x326f940"
+        }
+      ],
+      "status": "ok",
+      "va": "0x7ff792f0f940",
+      "rva": "0x326f940"
+    }
+  },
+  "derived": {
+    "tls_registry_slot": {
+      "source_offset": "0x30",
+      "disp32": "0x12ab0072",
+      "va": "0x7ff7a35d8ee8",
+      "rva": "0x13938ee8",
+      "source": "InGamePlayScreen::render"
+    },
+    "chat_send": {
+      "call_site_va": "0x7ff7913262b3",
+      "call_site_rva": "0x16862b3",
+      "rel32": "0xfff88d38",
+      "target_va": "0x7ff7912aeff0",
+      "target_rva": "0x160eff0",
+      "in_image": true,
+      "delta_vs_1_26_70_03": "0x24f90"
+    },
+    "input": {
+      "key_state": {
+        "disp32": "0x130dba57",
+        "target_va": "0x7ff7a3670c40",
+        "target_rva": "0x139d0c40",
+        "in_image": true
+      },
+      "cursor": {
+        "disp32": "0x1308b386",
+        "target_va": "0x7ff7a3620910",
+        "target_rva": "0x13980910",
+        "in_image": true
+      },
+      "left_button": {
+        "disp32": "0x1308b8a4",
+        "target_va": "0x7ff7a3620914",
+        "target_rva": "0x13980914",
+        "in_image": true
+      }
+    },
+    "item_map": {
+      "buckets": "0xa8",
+      "mask": "0xc0",
+      "head": "0x98",
+      "decoded_at_va": "0x7ff792e5f071"
+    }
+  },
+  "indices": {
+    "ClientInstance_getLocalPlayer": {
+      "pattern": "48 8B ?? ?? ?? ?? ?? FF 15 ?? ?? ?? ?? 8B 88 ?? ?? ?? ?? C1 E1",
+      "hits_in_module": 0,
+      "status": "unresolved",
+      "index": null
+    },
+    "ClientInstance_isMouseGrabbed": {
+      "pattern": "48 8B 80 ?? ?? ?? ?? FF 15 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ?? 0F 57 C0 33 C0 0F 11 85 ?? ?? ?? ?? 0F 11 85 ?? ?? ?? ?? 48 89 85",
+      "hits_in_module": 0,
+      "status": "unresolved",
+      "index": null
+    },
+    "Actor_baseTick": {
+      "pattern": "48 8B 80 ?? ?? ?? ?? FF 15 ?? ?? ?? ?? 48 8B 8B ?? ?? ?? ?? 48 85 C9 74 ?? F0 FF 41 08",
+      "hits_in_module": 0,
+      "status": "unresolved",
+      "index": null
+    },
+    "profile_derived": {
+      "ClientInstance_getLocalPlayer": {
+        "index": 13,
+        "source": "MoonlitNBT 1.26.70.03 profile ciSlotLocalPlayer=13 (vtable slot)",
+        "live_pattern": false
+      }
+    }
+  },
+  "static_offsets": {
+    "ClientInstance::getCamera": "0x288",
+    "LevelRendererPlayer::getFovX": "0xff0",
+    "LevelRendererPlayer::getFovY": "0x1004",
+    "ScreenContext::getGuiData": "0xa8",
+    "ScreenContext::getClock": "0xb0",
+    "ScreenContext::getTessellator": "0xb8",
+    "mce::MeshContext::getCamera": "0x18",
+    "mce::MeshContext::getCurrentShaderColor": "0x30",
+    "Dimension::getWeather": "0x1c0",
+    "Dimension::getBlockSourceFromMainChunkSource": "0xc0"
+  },
+  "field_offsets": {
+    "ClientInstance": {
+      "getCamera": "0x288",
+      "vtable_slot_LocalPlayer": 13,
+      "vtable_slot_GuiData": 190,
+      "vtable_slot_grabMouse": 280,
+      "vtable_slot_releaseMouse": 281,
+      "vtable_slot_refocusMouse": 282,
+      "guiData_getter_uses_out_param": false
+    },
+    "LevelRendererPlayer": {
+      "getFovX": "0xff0",
+      "getFovY": "0x1004"
+    },
+    "ScreenContext": {
+      "getGuiData": "0xa8",
+      "getClock": "0xb0",
+      "getTessellator": "0xb8"
+    },
+    "mce::MeshContext": {
+      "getCamera": "0x18",
+      "getCurrentShaderColor": "0x30"
+    },
+    "Dimension": {
+      "getWeather": "0x1c0",
+      "getBlockSourceFromMainChunkSource": "0xc0"
+    },
+    "ItemStack": {
+      "itemWeak": "0x8",
+      "itemUserData": "0x10",
+      "itemBlock": "0x18",
+      "itemAux": "0x20",
+      "itemCount": "0x22",
+      "itemWasPickedUp": "0x25",
+      "size": "0x80"
+    },
+    "LocalPlayer": {
+      "inventoryProxy": "0x5f8",
+      "vtable_slot_getSelectedItem": 77
+    },
+    "InventoryProxy": {
+      "hasInventory": "0xb0",
+      "inventory": "0xb8",
+      "selectedSlot": 16
+    },
+    "CompoundTag": {
+      "mapHeader": "0x8",
+      "mapRoot": "0x8",
+      "nodeLeft": "0x0",
+      "nodeParent": "0x8",
+      "nodeRight": "0x10",
+      "nodeColor": "0x19",
+      "nodeKey": "0x20",
+      "nodeValue": "0x40",
+      "nodeStride": "0x60"
+    },
+    "ListTag": {
+      "elemType": "0x20",
+      "first": "0x8",
+      "end": "0x10"
+    },
+    "Tag": {
+      "payload": "0x8",
+      "vtable_slot_getId": 5,
+      "vtable_slot_getId_alt": 25,
+      "vtable_slot_write": 2
+    },
+    "GuiData": {
+      "screenSize": "0x40",
+      "scaledSize": "0x50",
+      "scale": "0x5c",
+      "multiplier": "0x60",
+      "messages": "0x178"
+    },
+    "GuiMessage": {
+      "size": "0x118",
+      "text": "0x8",
+      "tts": "0x50",
+      "author": "0x70",
+      "full": "0x90",
+      "xuid": "0xd8",
+      "opt1": "0x28",
+      "opt1Has": "0x48",
+      "opt2": "0xb0",
+      "opt2Has": "0xd0"
+    },
+    "ChatBox": {
+      "boxString": "0x18"
+    },
+    "ItemRegistry": {
+      "tlsContextOffset": "0x28f8",
+      "mapHead": "0x98",
+      "mapSize": "0xa0",
+      "nodeNext": "0x0",
+      "nodeName": "0x18",
+      "nodeItem": "0x48"
+    },
+    "MinecraftUIRenderContext": {
+      "vtable_slot_getLineLength": 1,
+      "vtable_slot_drawDebugText": 4,
+      "vtable_slot_fillRectangle": 16,
+      "vtable_slot_drawText": 5,
+      "textApi": 5,
+      "textItemStride": "0x68",
+      "textItemColor": "0x40",
+      "textItemAlignment": "0x50",
+      "textItemMeasure": "0x54",
+      "textItemCaret": "0x5c",
+      "textItemFlags": "0x60",
+      "textItemVariant": "0x38"
+    }
+  },
+  "provenance": {
+    "signatures": "live CE AOBScan of module .text; patterns from the 1.26.70.03 retail table (all verified live on 1.26.71.1)",
+    "derived": "decoded live from the resolved instruction bytes / callsite",
+    "static_offsets": "Eclipse offset_manager.hpp compile-time constants",
+    "field_offsets": "carried from MoonlitNBT k_1_26_70_03 profile + Eclipse offset_manager; byte offsets only (no file VAs)",
+    "note": "1.26.71.1 is a minor patch over 1.26.70.03. Function addresses are live-resolved; structure/field offsets are from the 1.26.70.03 profile and were not individually re-measured on 1.26.71.1."
+  },
+  "summary": {
+    "signatures_total": 18,
+    "signatures_resolved": 18,
+    "signatures_unresolved": 0,
+    "indices_resolved": 0
+  },
+  "from_cache": false
+}
